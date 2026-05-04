@@ -1,0 +1,35 @@
+.postjob-page {
+  padding: 30px;
+}
+
+.postjob-page h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.postjob-form {
+  max-width: 600px;
+  margin: auto;
+  display: grid;
+  gap: 14px;
+}
+
+.postjob-form input,
+.postjob-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.postjob-form textarea {
+  height: 120px;
+}
+
+.postjob-form button {
+  padding: 12px;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}

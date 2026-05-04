@@ -1,0 +1,163 @@
+/* src/styles/InterviewPage.css */
+
+.interview-page{
+  min-height:100vh;
+  padding:110px 20px 40px;
+  color:white;
+}
+
+.interview-container{
+  max-width:1200px;
+  margin:auto;
+}
+
+.interview-title{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:28px;
+}
+
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:18px;
+  margin-bottom:24px;
+}
+
+.stat-card{
+  padding:24px;
+  border-radius:20px;
+  text-align:center;
+  font-size:32px;
+  font-weight:700;
+  color:white;
+}
+
+.stat-card span{
+  display:block;
+  margin-top:8px;
+  font-size:14px;
+}
+
+.blue{background:#2563eb;}
+.green{background:#16a34a;}
+.red{background:#dc2626;}
+
+.interview-form-card,
+.interview-card{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(14px);
+  border-radius:22px;
+  padding:26px;
+}
+
+.interview-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:14px;
+}
+
+.interview-grid input,
+.interview-grid select{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  outline:none;
+}
+
+.schedule-btn{
+  width:100%;
+  margin-top:18px;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#2563eb;
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.section-title{
+  font-size:30px;
+  margin:34px 0 18px;
+}
+
+.interview-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:18px;
+}
+
+.interview-card h3{
+  font-size:26px;
+  margin-bottom:12px;
+}
+
+.interview-card p{
+  margin-bottom:8px;
+  color:#e5e7eb;
+}
+
+.status-badge{
+  display:inline-block;
+  margin-top:10px;
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:14px;
+  font-weight:700;
+}
+
+.status-blue{
+  background:#2563eb;
+}
+
+.status-green{
+  background:#16a34a;
+}
+
+.status-red{
+  background:#dc2626;
+}
+
+.btn-group-custom{
+  display:grid;
+  gap:10px;
+  margin-top:18px;
+}
+
+.complete-btn,
+.cancel-btn,
+.delete-btn{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.complete-btn{
+  background:#16a34a;
+}
+
+.cancel-btn{
+  background:#f59e0b;
+}
+
+.delete-btn{
+  background:#dc2626;
+}
+
+@media(max-width:768px){
+  .interview-page{
+    padding:100px 14px 30px;
+  }
+
+  .interview-title{
+    font-size:32px;
+  }
+
+  .section-title{
+    font-size:24px;
+  }
+}

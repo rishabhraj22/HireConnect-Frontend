@@ -1,0 +1,162 @@
+/* src/styles/Navbar.css */
+
+.navbar{
+  width:100%;
+  padding:14px 28px;
+  background:rgba(6,18,45,0.92);
+  backdrop-filter:blur(14px);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:800;
+  color:#38bdf8;
+  cursor:pointer;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-left:auto;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:17px;
+  font-weight:500;
+  transition:0.3s ease;
+}
+
+.nav-links a:hover,
+.active{
+  color:#38bdf8;
+}
+
+.nav-right-section{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-left:14px;
+}
+
+.nav-user{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:8px 12px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.08);
+}
+
+.nav-user span{
+  font-size:16px;
+}
+
+.logout-btn{
+  border:none;
+  padding:10px 14px;
+  border-radius:10px;
+  background:#ef4444;
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.hamburger{
+  display:none;
+  font-size:26px;
+  color:white;
+  cursor:pointer;
+}
+
+@media(max-width:950px){
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:72px;
+    right:16px;
+    width:260px;
+    background:rgba(6,18,45,0.98);
+    padding:18px;
+    border-radius:20px;
+    display:none;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+
+  .show-menu{
+    display:flex;
+  }
+
+  .nav-right-section{
+    flex-direction:column;
+    width:100%;
+    margin-left:0;
+  }
+
+  .logout-btn,
+  .nav-user{
+    width:100%;
+    justify-content:center;
+  }
+}
+
+@media(max-width:600px){
+
+  .navbar{
+    padding:12px 18px;
+  }
+
+  .logo{
+    font-size:25px;
+  }
+
+  .nav-links{
+    width:220px;
+  }
+}
+
+/* Align right section nicely */
+.nav-right-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 20px;
+}
+
+/* User section */
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e5e7eb;
+  font-weight: 500;
+}
+
+/* Better logout button */
+.logout-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #ef4444;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}

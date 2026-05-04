@@ -1,0 +1,150 @@
+.jobs-page{
+  min-height:100vh;
+  padding:110px 30px 40px;
+  color:white;
+}
+
+.jobs-page h1{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:28px;
+}
+
+/* Search Filters */
+.filter-bar{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:14px;
+  margin-bottom:35px;
+}
+
+.filter-bar input{
+  padding:14px 16px;
+  border:none;
+  border-radius:12px;
+  outline:none;
+  background:rgba(255,255,255,0.12);
+  color:white;
+  backdrop-filter:blur(10px);
+}
+
+.filter-bar input::placeholder{
+  color:rgba(255,255,255,0.75);
+}
+
+.filter-bar input:focus{
+  box-shadow:0 0 0 4px rgba(59,130,246,0.18);
+}
+
+.filter-bar button{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:700;
+  transition:0.3s ease;
+}
+
+.filter-bar button:first-of-type{
+  background:#2563eb;
+  color:white;
+}
+
+.filter-bar button:last-of-type{
+  background:#7c3aed;
+  color:white;
+}
+
+.filter-bar button:hover{
+  transform:translateY(-2px);
+}
+
+/* Jobs Grid */
+.jobs-grid{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:22px;
+}
+
+/* Job Card */
+.job-card{
+  background:rgba(255,255,255,0.08);
+  border-radius:20px;
+  padding:24px;
+  backdrop-filter:blur(14px);
+  transition:0.3s ease;
+}
+
+.job-card:hover{
+  transform:translateY(-6px);
+  background:rgba(255,255,255,0.12);
+}
+
+.job-card h2{
+  font-size:24px;
+  margin-bottom:14px;
+  color:#ffffff;
+}
+
+.job-card p{
+  color:#e5e7eb;
+  margin-bottom:8px;
+  line-height:1.5;
+}
+
+/* Buttons */
+.apply-btn,
+.delete-btn{
+  margin-top:12px;
+  margin-right:10px;
+  display:inline-block;
+  text-decoration:none;
+  padding:11px 18px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:700;
+  transition:0.3s ease;
+}
+
+.apply-btn{
+  background:#22c55e;
+  color:white;
+}
+
+.delete-btn{
+  background:#f59e0b;
+  color:white;
+}
+
+.apply-btn:hover,
+.delete-btn:hover{
+  transform:translateY(-2px);
+}
+
+/* Empty */
+.no-jobs{
+  text-align:center;
+  font-size:18px;
+  color:#d1d5db;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+  .jobs-page{
+    padding:100px 18px 30px;
+  }
+
+  .jobs-page h1{
+    font-size:34px;
+  }
+
+  .jobs-grid{
+    grid-template-columns:1fr;
+  }
+}

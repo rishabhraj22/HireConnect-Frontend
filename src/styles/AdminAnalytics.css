@@ -1,0 +1,81 @@
+.analytics-page{
+  min-height:100vh;
+  padding:110px 30px 40px;
+  color:white;
+}
+
+/* Title */
+.analytics-title{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:8px;
+}
+
+.analytics-subtitle{
+  text-align:center;
+  color:#9ca3af;
+  margin-bottom:40px;
+}
+
+/* Grid */
+.analytics-grid{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+
+/* Cards */
+.analytics-card{
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  background:linear-gradient(
+    145deg,
+    rgba(255,255,255,0.08),
+    rgba(255,255,255,0.02)
+  );
+  backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.3s ease;
+}
+
+.analytics-card:hover{
+  transform:translateY(-8px) scale(1.02);
+  box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Value */
+.analytics-value{
+  font-size:34px;
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+/* Extra Section */
+.analytics-extra{
+  max-width:1100px;
+  margin:60px auto 0;
+  padding:30px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.analytics-extra h2{
+  margin-bottom:10px;
+  color:#38bdf8;
+}
+
+.analytics-extra p{
+  color:#9ca3af;
+}
+
+.analytics-chart {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+}

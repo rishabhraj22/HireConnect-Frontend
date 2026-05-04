@@ -1,0 +1,148 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+.login-box {
+  width: 420px;
+  padding: 40px;
+  border-radius: 24px;
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow: 0 10px 35px rgba(0,0,0,0.30);
+  text-align: center;
+
+  animation: fadeUp 0.8s ease;
+}
+
+.login-box h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.login-box p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  padding: 15px 18px;
+  margin-bottom: 18px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 16px;
+
+  background: rgba(255,255,255,0.18);
+  color: white;
+}
+
+.login-box input::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+
+  background: #7c3aed;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #8b5cf6;
+  transform: translateY(-2px);
+}
+
+/* Bottom Text */
+.login-footer {
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.login-footer span {
+  color: #c4b5fd;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-footer span:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.error-text {
+  color: #fca5a5;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.top-link {
+  text-align: left;
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: #ddd6fe;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.top-link:hover {
+  color: white;
+}
+
+.login-badge{
+  display:inline-block;
+  padding:8px 18px;
+  margin-bottom:18px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.08);
+  color:#c4b5fd;
+  font-size:13px;
+  font-weight:700;
+}
+
+.login-box input:focus{
+  border:1px solid #8b5cf6;
+  box-shadow:0 0 0 4px rgba(139,92,246,0.18);
+}
+
+.login-btn:disabled{
+  opacity:0.7;
+  cursor:not-allowed;
+}
+
+.login-box:hover{
+  transform:translateY(-3px);
+  transition:0.3s ease;
+}
